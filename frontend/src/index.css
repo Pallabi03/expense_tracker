@@ -1,0 +1,182 @@
+/* Import fonts */
+@import url('https://fonts.googleapis.com/css2?family=Handjet:wght@500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Handjet:wght@500&family=Montserrat&display=swap');
+
+/* Global Reset */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* Define font classes */
+.font-bold {
+  font-weight: 700;
+}
+
+.font-mont {
+  font-family: 'Montserrat', sans-serif;
+}
+
+.font-handjet {
+  font-family: 'Handjet', cursive;
+}
+
+/* Tailwind CSS (base, components, utilities) */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base Color Palette */
+:root {
+  --primary-color: #C599B6; /* Fresh Green */
+  --secondary-color: #E6B2BA; /* Vibrant Orange */
+  --background-color: #FAD0C4; /* Soft Gray */
+  --text-color: #333333; /* Dark Text */
+  --border-color: #FFF7F3; /* Light Border */
+  --highlight-color: #FF8383; /* Bright Yellow */
+  --input-bg-color: #FFFFFF; /* White Input Background */
+  --input-border-color: #A19AD3; /* Light Input Border */
+  --input-focus-color: #A19AD3; /* Green Input Focus */
+}
+
+/* Body Styles */
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+/* Input styling */
+input[type="date"] {
+  background-color: var(--input-bg-color);
+  padding: 15px;
+  height: 45px;
+  font-family: "Roboto Mono", monospace;
+  color: var(--text-color);
+  font-size: 18px;
+  border: 1px solid var(--input-border-color);
+  outline: none;
+  border-radius: 15px;
+  transition: border 0.3s ease;
+}
+
+input[type="date"]:focus {
+  border-color: var(--input-focus-color);
+}
+
+/* Custom Date Input Calendar Picker */
+::-webkit-calendar-picker-indicator {
+  background-color: var(--primary-color);
+  padding: 7px;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+/* Scrollbar styles */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--primary-color) var(--background-color);
+}
+
+*::-webkit-scrollbar {
+  width: 12px;
+}
+
+*::-webkit-scrollbar-track {
+  border-radius: 8px;
+  background-color: var(--background-color);
+}
+
+*::-webkit-scrollbar-thumb {
+  border-radius: 6px;
+  background-color: var(--primary-color);
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: var(--highlight-color);
+}
+
+/* Hiding the spin buttons of number input */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  display: none;
+}
+
+/* Tailwind focus animation */
+@layer components {
+  .focus-animation {
+    @apply focus:outline-dashed focus:outline-2 transition-all focus:outline-offset-4 focus:outline-white;
+  }
+}
+
+/* Responsive Layouts */
+@media (max-width: 1085px) {
+  .smr {
+    @apply grid grid-flow-row gap-2 justify-center;
+  }
+
+  .category {
+    @apply bg-white text-black w-fit p-1 pl-3 pr-3 rounded-md;
+    background-color: var(--primary-color);
+    color: var(--background-color);
+    font-weight: bold;
+  }
+}
+
+@media (max-width: 940px) {
+  .listrr {
+    @apply grid-cols-1;
+  }
+
+  .flexing {
+    @apply flex-col;
+  }
+
+  .category {
+    @apply p-2;
+    background-color: var(--secondary-color);
+    color: var(--background-color);
+  }
+}
+
+/* Card / Box Layout for Sections */
+.card {
+  background-color: var(--background-color);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+/* Button Styling */
+button {
+  background-color: var(--primary-color);
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: var(--secondary-color);
+}
+
+/* Header Styles */
+header {
+  background-color: var(--primary-color);
+  color: var(--background-color);
+  padding: 15px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2rem;
+  font-family: 'Handjet', cursive;
+  margin: 0;
+}
