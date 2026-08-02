@@ -51,7 +51,7 @@ Before starting, make sure you have the following installed:
 1. Clone the repository:
 
     ```bash
-    git clone https://github.com/sharonrose28/Expense-Tracker.git
+    https://github.com/Pallabi03/expense_tracker.git
     ```
 
 2. Navigate to the backend directory:
