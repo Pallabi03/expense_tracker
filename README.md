@@ -57,7 +57,7 @@ Before starting, make sure you have the following installed:
 2. Navigate to the backend directory:
 
     ```bash
-    cd expense-Tracker/backend
+    cd expense_tracker/backend
     ```
 
 3. Install backend dependencies:
