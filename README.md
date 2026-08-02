@@ -57,7 +57,7 @@ Before starting, make sure you have the following installed:
 2. Navigate to the backend directory:
 
     ```bash
-    cd Expense-Tracker/backend
+    cd expense-Tracker/backend
     ```
 
 3. Install backend dependencies:
@@ -128,5 +128,3 @@ Feel free to fork the repository and create a pull request for new features, imp
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
-
-Feel free to make adjustments as necessary, depending on any specific features or custom configurations you may have added to your project. Let me know if you need further modifications!
